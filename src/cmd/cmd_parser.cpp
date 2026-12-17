@@ -107,6 +107,7 @@ void CmdParser::ShowUseage()
     std::cout << " For details, see the developer documentation.\n";
     std::cout << "    --ids               Save id_defined.json direcory.\n";
     std::cout << "    --defined-ids       Input id_defined.json path.\n";
+    std::cout << "    --defined-sysids    Input system id_defined.json path, can add multiple.\n";
     std::cout << "    --dependEntry       Build result directory of the specified entry module when the feature";
     std::cout << " module resources are independently built in the FA model.\n";
     std::cout << "    --icon-check        Enable the PNG image verification function for icons and startwindows.\n";
